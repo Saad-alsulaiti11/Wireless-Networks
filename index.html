@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WiFi Technology & Security</title>
+<style>
+body{
+font-family: Arial;
+background:#f2f6ff;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#2b4cff;
+color:white;
+padding:20px;
+}
+
+.container{
+width:80%;
+margin:auto;
+padding:20px;
+}
+
+section{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+border:none;
+background:#2b4cff;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d33b3;
+}
+
+.quiz-question{
+margin-top:20px;
+}
+
+.result{
+font-size:20px;
+font-weight:bold;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>WiFi Technology & Data Security</h1>
+<p>Interactive Learning Website</p>
+</header>
+
+<div class="container">
+
+<section>
+<h2>How WiFi Works</h2>
+<p>
+Wi-Fi is a wireless technology that allows devices like smartphones, laptops,
+and tablets to connect to the internet without cables. It sends data using
+radio waves. The internet first reaches a modem, which is connected to a
+wireless router. The router converts internet data into radio signals and
+broadcasts them. Devices detect the signals and connect using the WiFi name
+and password.
+</p>
+</section>
+
+<section>
+<h2>Why WiFi Security Is Important</h2>
+<p>
+Because WiFi signals travel through the air, unauthorized users might try
+to intercept them. Without protection, hackers could access passwords,
+personal data, or financial information. Security measures protect privacy
+and prevent others from misusing the network.
+</p>
+</section>
+
+<section>
+<h2>Encryption</h2>
+<p>
+Encryption converts readable data (plaintext) into unreadable data
+(ciphertext). Only someone with the correct key can decrypt the message.
+For example, if every letter is shifted two letters back in the alphabet,
+"hello" becomes "fcjjm".
+</p>
+</section>
+
+<section>
+<h2>Caesar Cipher</h2>
+<p>
+The Caesar cipher is a simple encryption method named after Julius Caesar.
+Each letter in a message is shifted forward in the alphabet by a fixed
+number. For example, if letters are shifted three places, "hello" becomes
+"khoor". The receiver shifts the letters back to read the original message.
+</p>
+</section>
+
+<section>
+<h2>Public and Private Keys</h2>
+<p>
+Modern encryption often uses asymmetric encryption. This method uses two
+keys: a public key and a private key. The public key is shared with others
+to encrypt messages. The private key is kept secret and is used to decrypt
+the messages securely.
+</p>
+</section>
+
+<section>
+<h2>Multiple Choice Quiz</h2>
+
+<div class="quiz-question">
+<p>1. What does WiFi use to transmit data?</p>
+<button onclick="check(this,true)">Radio Waves</button>
+<button onclick="check(this,false)">Cables</button>
+<button onclick="check(this,false)">Satellites</button>
+<button onclick="check(this,false)">Bluetooth</button>
+</div>
+
+<div class="quiz-question">
+<p>2. Which device broadcasts WiFi signals?</p>
+<button onclick="check(this,false)">Modem</button>
+<button onclick="check(this,true)">Router</button>
+<button onclick="check(this,false)">Keyboard</button>
+<button onclick="check(this,false)">Monitor</button>
+</div>
+
+<div class="quiz-question">
+<p>3. What does encryption do?</p>
+<button onclick="check(this,true)">Makes data unreadable</button>
+<button onclick="check(this,false)">Deletes data</button>
+<button onclick="check(this,false)">Speeds up WiFi</button>
+<button onclick="check(this,false)">Stores files</button>
+</div>
+
+<div class="quiz-question">
+<p>4. Who used the Caesar Cipher?</p>
+<button onclick="check(this,true)">Julius Caesar</button>
+<button onclick="check(this,false)">Albert Einstein</button>
+<button onclick="check(this,false)">Bill Gates</button>
+<button onclick="check(this,false)">Isaac Newton</button>
+</div>
+
+<div class="quiz-question">
+<p>5. Which key is kept secret in asymmetric encryption?</p>
+<button onclick="check(this,false)">Public Key</button>
+<button onclick="check(this,true)">Private Key</button>
+</div>
+
+</section>
+
+<section>
+<h2>True or False</h2>
+
+<div class="quiz-question">
+<p>1. WiFi requires cables to connect devices.</p>
+<button onclick="check(this,false)">True</button>
+<button onclick="check(this,true)">False</button>
+</div>
+
+<div class="quiz-question">
+<p>2. Hackers can intercept WiFi signals.</p>
+<button onclick="check(this,true)">True</button>
+<button onclick="check(this,false)">False</button>
+</div>
+
+<div class="quiz-question">
+<p>3. Encryption protects data.</p>
+<button onclick="check(this,true)">True</button>
+<button onclick="check(this,false)">False</button>
+</div>
+
+<div class="quiz-question">
+<p>4. Caesar cipher shifts letters in the alphabet.</p>
+<button onclick="check(this,true)">True</button>
+<button onclick="check(this,false)">False</button>
+</div>
+
+<div class="quiz-question">
+<p>5. Public keys must always be kept secret.</p>
+<button onclick="check(this,false)">True</button>
+<button onclick="check(this,true)">False</button>
+</div>
+
+<button onclick="showScore()">Show Score</button>
+
+<div class="result" id="result"></div>
+
+</section>
+
+</div>
+
+<script>
+
+let score = 0;
+let answered = 0;
+
+function check(button, correct){
+answered++;
+
+if(correct){
+score++;
+button.style.background = "green";
+}
+else{
+button.style.background = "red";
+}
+}
+
+function showScore(){
+document.getElementById("result").innerHTML =
+"You scored " + score + " out of " + answered;
+}
+
+</script>
+
+</body>
+</html>
